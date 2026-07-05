@@ -1,0 +1,52 @@
+# =========================
+# Backend (.NET / ASP.NET Core)
+# =========================
+backend/**/bin/
+backend/**/obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio
+.vs/
+*.vssscc
+
+# Base de datos local (SQLite)
+backend/**/*.db
+backend/**/*.db-shm
+backend/**/*.db-wal
+
+# Archivos de configuración con secretos
+backend/**/appsettings.Development.json
+backend/**/appsettings.Local.json
+backend/**/secrets.json
+
+# Resultados de test
+backend/**/TestResults/
+
+# =========================
+# Frontend (React / Vite)
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# =========================
+# Editor / SO
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs generales
+# =========================
+*.log
