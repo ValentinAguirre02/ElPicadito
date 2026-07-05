@@ -1,0 +1,6 @@
+@ElPicadito.Web_HostAddress = http://localhost:5270
+
+GET {{ElPicadito.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

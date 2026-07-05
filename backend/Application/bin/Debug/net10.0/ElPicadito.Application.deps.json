@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ElPicadito.Application/1.0.0": {
+        "dependencies": {
+          "ElPicadito.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ElPicadito.Application.dll": {}
+        }
+      },
+      "ElPicadito.Domain/1.0.0": {
+        "runtime": {
+          "ElPicadito.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ElPicadito.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ElPicadito.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
