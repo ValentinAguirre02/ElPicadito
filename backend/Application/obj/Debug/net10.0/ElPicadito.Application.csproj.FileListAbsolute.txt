@@ -1,0 +1,16 @@
+C:\Users\valen\ElPicadito\backend\Application\bin\Debug\net10.0\ElPicadito.Application.deps.json
+C:\Users\valen\ElPicadito\backend\Application\bin\Debug\net10.0\ElPicadito.Application.dll
+C:\Users\valen\ElPicadito\backend\Application\bin\Debug\net10.0\ElPicadito.Application.pdb
+C:\Users\valen\ElPicadito\backend\Application\bin\Debug\net10.0\ElPicadito.Domain.dll
+C:\Users\valen\ElPicadito\backend\Application\bin\Debug\net10.0\ElPicadito.Domain.pdb
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadito.Application.csproj.AssemblyReference.cache
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadito.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadito.Application.AssemblyInfoInputs.cache
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadito.Application.AssemblyInfo.cs
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadito.Application.csproj.CoreCompileInputs.cache
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadito.Application.sourcelink.json
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadi.28732CE8.Up2Date
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadito.Application.dll
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\refint\ElPicadito.Application.dll
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ElPicadito.Application.pdb
+C:\Users\valen\ElPicadito\backend\Application\obj\Debug\net10.0\ref\ElPicadito.Application.dll
