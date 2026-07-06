@@ -1,0 +1,57 @@
+using Application.Interfaces;
+using Application.Services;
+using Infrastructure.Services;
+using Web.Middleware;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// ---------------------------
+// Servicios (Dependency Injection)
+// ---------------------------
+
+// Controllers
+builder.Services.AddControllers();
+
+// Swagger
+builder.Services.AddEndpointsApiExplorer();
+builder.Services.AddSwaggerGen();
+
+// Application Services
+builder.Services.AddScoped<IUserService, UserService>();
+
+// Infrastructure Services
+builder.Services.AddScoped<IPasswordHasher, PasswordHasherService>();
+
+// TODO: Repositorios (cuando armemos UserRepository con EF Core)
+// builder.Services.AddScoped<IUserRepository, UserRepository>();
+
+// TODO: DbContext (cuando lo armemos)
+// builder.Services.AddDbContext<AppDbContext>(options =>
+//     options.UseSqlite(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+// TODO: Autenticación JWT (cuando la armemos)
+// builder.Services.AddAuthentication(...)
+
+var app = builder.Build();
+
+// ---------------------------
+// Pipeline HTTP
+// ---------------------------
+
+// Middleware de excepciones - va primero para capturar todo lo que pasa después
+app.UseMiddleware<GlobalExceptionHandlingMiddleware>();
+
+if (app.Environment.IsDevelopment())
+{
+    app.UseSwagger();
+    app.UseSwaggerUI();
+}
+
+app.UseHttpsRedirection();
+
+// TODO: app.UseAuthentication(); — va antes de UseAuthorization, cuando armemos JWT
+app.UseAuthorization();
+
+app.MapControllers();
+
+app.Run();

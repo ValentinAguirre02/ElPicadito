@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj": {}
+    "c:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj": {}
   },
   "projects": {
-    "C:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj": {
+    "c:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj",
+        "projectUniqueName": "c:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj",
         "projectName": "ElPicadito.Application",
-        "projectPath": "C:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj",
+        "projectPath": "c:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj",
         "packagesPath": "C:\\Users\\valen\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\valen\\ElPicadito\\backend\\Application\\obj\\",
+        "outputPath": "c:\\Users\\valen\\ElPicadito\\backend\\Application\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\valen\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -26,8 +26,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj": {
-                "projectPath": "C:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj"
+              "c:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj": {
+                "projectPath": "c:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj"
               }
             }
           }
@@ -341,14 +341,14 @@
         }
       }
     },
-    "C:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj": {
+    "c:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj",
+        "projectUniqueName": "c:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj",
         "projectName": "ElPicadito.Domain",
-        "projectPath": "C:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj",
+        "projectPath": "c:\\Users\\valen\\ElPicadito\\backend\\Domain\\ElPicadito.Domain.csproj",
         "packagesPath": "C:\\Users\\valen\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\valen\\ElPicadito\\backend\\Domain\\obj\\",
+        "outputPath": "c:\\Users\\valen\\ElPicadito\\backend\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\valen\\AppData\\Roaming\\NuGet\\NuGet.Config"

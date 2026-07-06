@@ -50,11 +50,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\valen\\ElPicadito\\backend\\Infrastructure\\ElPicadito.Infrastructure.csproj",
+      "projectUniqueName": "c:\\Users\\valen\\ElPicadito\\backend\\Infrastructure\\ElPicadito.Infrastructure.csproj",
       "projectName": "ElPicadito.Infrastructure",
-      "projectPath": "C:\\Users\\valen\\ElPicadito\\backend\\Infrastructure\\ElPicadito.Infrastructure.csproj",
+      "projectPath": "c:\\Users\\valen\\ElPicadito\\backend\\Infrastructure\\ElPicadito.Infrastructure.csproj",
       "packagesPath": "C:\\Users\\valen\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\valen\\ElPicadito\\backend\\Infrastructure\\obj\\",
+      "outputPath": "c:\\Users\\valen\\ElPicadito\\backend\\Infrastructure\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\valen\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -69,8 +69,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj": {
-              "projectPath": "C:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj"
+            "c:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj": {
+              "projectPath": "c:\\Users\\valen\\ElPicadito\\backend\\Application\\ElPicadito.Application.csproj"
             }
           }
         }

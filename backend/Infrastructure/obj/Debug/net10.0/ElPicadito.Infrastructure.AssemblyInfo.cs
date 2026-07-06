@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ElPicadito.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b2a7cc9a0b99eaa5a68cc535c1e62a71c786c7cd")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5112fd5809dd52a078789736585b6dc58d892fc4")]
 [assembly: System.Reflection.AssemblyProductAttribute("ElPicadito.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ElPicadito.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
